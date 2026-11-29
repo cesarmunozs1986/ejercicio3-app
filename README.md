@@ -1,6 +1,6 @@
 # Ejercicio 3: Bootstrap, Firebase Auth, Storage y APK con Cordova
 
-Aplicación web y móvil desarrollada con React para la asignatura Programación de Componentes. Es la versión final del formulario de registro de clientes: está estilizada con Bootstrap, exige iniciar sesión con Firebase Authentication, sube la foto de cada cliente a Firebase Storage y guarda los datos en Firestore. El mismo código se exporta como aplicación Android (APK) usando Apache Cordova.
+Aplicación web y móvil desarrollada con React . Es la versión final del formulario de registro de clientes: está estilizada con Bootstrap, exige iniciar sesión con Firebase Authentication, sube la foto de cada cliente a Firebase Storage y guarda los datos en Firestore. El mismo código se exporta como aplicación Android (APK) usando Apache Cordova.
 
 ## Tecnologías
 
@@ -20,7 +20,7 @@ Aplicación web y móvil desarrollada con React para la asignatura Programación
 
 1. Registrar una aplicación web en el proyecto y copiar el `firebaseConfig` en `src/firebase.js`.
 2. **Authentication**: habilitar el proveedor "Correo electrónico/contraseña".
-3. **Firestore Database**: crear la base de datos y publicar estas reglas:
+3. **Firestore Database**: se creaa la base de datos y publicar estas reglas:
 
 ```
 rules_version = '2';
@@ -120,11 +120,11 @@ ejercicio3-app
 ## Validaciones
 
 - **Login**: correo obligatorio y válido, contraseña de al menos 6 caracteres y confirmación igual a la contraseña al crear una cuenta (regla propia `igual_password`).
-- **Formulario**: las mismas reglas del Ejercicio 2 (nombre, correo, celular chileno, edad de 18 a 99, región, mensaje y términos), más la foto: obligatoria, debe ser imagen (`imagen`) y pesar como máximo 2 MB (`max_2mb`).
+- **Formulario**: (nombre, correo, celular chileno, edad de 18 a 99, región, mensaje y términos), más la foto: obligatoria, debe ser imagen (`imagen`) y pesar como máximo 2 MB (`max_2mb`).
 
 ## Generación del APK con Cordova
 
-### 1. Preparar el entorno (una sola vez)
+### 1. Preparar el entorno 
 
 - Instalar JDK 17 y definir la variable `JAVA_HOME`.
 - Instalar Android Studio y, desde SDK Manager, el Android SDK Platform y las Build-Tools de la versión que pide cordova-android. Definir `ANDROID_HOME` y agregar `platform-tools` al `PATH`.
@@ -163,7 +163,7 @@ El APK queda en `cordova/platforms/android/app/build/outputs/apk/release/app-rel
 
 ### 5. Probar en un dispositivo
 
-Copiar el APK al teléfono e instalarlo (permitiendo la instalación de apps de origen desconocido), o con el teléfono conectado por USB y la depuración USB activa:
+Copiar el APK al teléfono e instalarlo:
 
 ```bash
 adb install -r platforms/android/app/build/outputs/apk/release/app-release.apk
