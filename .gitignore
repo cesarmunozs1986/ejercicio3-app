@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+
+# Cordova
+cordova/www
+cordova/platforms
+cordova/plugins
+cordova/node_modules
+cordova/build.json
+
+# Firma del APK
+*.keystore
+*.jks

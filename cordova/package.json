@@ -1,0 +1,10 @@
+{
+  "name": "cl.examen.registroclientes",
+  "displayName": "Registro Clientes",
+  "version": "1.0.0",
+  "private": true,
+  "cordova": {
+    "platforms": [],
+    "plugins": {}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "android": {
+    "release": {
+      "keystore": "../registro.keystore",
+      "storePassword": "CLAVE_DEL_KEYSTORE",
+      "alias": "registro",
+      "password": "CLAVE_DE_LA_LLAVE",
+      "packageType": "apk"
+    }
+  }
+}
